@@ -7,7 +7,7 @@
   "icon": "PlugZap",
   "repo": "mchacher/sowel-plugin-tuya",
   "author": "mchacher",
-  "sowelVersion": ">=1.71.0",
+  "sowelVersion": ">=1.110.0",
   "settings": [
     {
       "key": "host",

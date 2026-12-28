@@ -293,8 +293,8 @@ describe("depow_v2 discovery", () => {
     const cat = (key: string) => d.data.find((x) => x.key === key)?.category;
     expect(cat("power")).toBe("power");
     expect(cat("energy")).toBe("energy");
-    expect(cat("charge")).toBe("appliance_state");
-    expect(cat("sessionEnergy")).toBe("ev_session_energy");
+    expect(cat("charge")).toBe("on_off_state");
+    expect(cat("sessionEnergy")).toBe("session_energy");
     expect(d.orders.find((o) => o.key === "charge")?.category).toBe("toggle_power");
   });
 
@@ -303,9 +303,9 @@ describe("depow_v2 discovery", () => {
     const cat = (key: string) => d.data.find((x) => x.key === key)?.category;
     expect(cat("vehicle")).toBe("ev_vehicle_state");
     expect(cat("currentSetpoint")).toBe("ev_charge_current");
-    expect(cat("sessionEnergy")).toBe("ev_session_energy");
+    expect(cat("sessionEnergy")).toBe("session_energy");
     // Unchanged.
-    expect(cat("charge")).toBe("appliance_state");
+    expect(cat("charge")).toBe("on_off_state");
     expect(cat("power")).toBe("power");
     expect(cat("energy")).toBe("energy");
     expect(cat("temperature")).toBe("temperature_device");
