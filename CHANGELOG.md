@@ -2,6 +2,12 @@
 
 All notable changes to this plugin. Versions follow semver; the registry in `mchacher/sowel` carries the SHA256 of each released tarball.
 
+## v0.3.0
+
+**The categories of Sowel 1.110.0** (core spec 271), which this version therefore requires.
+
+- Whether the charger is on is published as `on_off_state`, and the energy of the session as `session_energy`. Keys do not change: the equipments you already have keep their links.
+
 ## v0.2.1
 
 - **An idle charger no longer reads as "old measurement"**: while it does not charge, its 0 W is known, and republished on every read.
